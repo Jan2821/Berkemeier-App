@@ -1,0 +1,7 @@
+{
+  "name": "Autohaus Berkemeier Invoice Manager",
+  "description": "A professional invoice management system for car dealerships, designed to replicate the specific layout of Autohaus Berkemeier invoices for vehicle sales and workshop services.",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
